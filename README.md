@@ -67,6 +67,7 @@ Now, Queue becomes empty, So, terminate these process of iteration.
 
 </ol>
 <H3>PROGRAM</H3>
+
 ```
 from collections import deque
 from collections import defaultdict
@@ -97,6 +98,7 @@ visited = defaultdict(bool)
 traversedpath = bfs(graph,start,visited,path)
 print(traversedpath)
 ```
+
 <hr>
 <h3>Sample Input</h3>
 <hr>
@@ -132,6 +134,7 @@ G F <BR>
 <hr>
 ['0', '1', '2', '3', '4']
 <hr>
+
 <h3>Result:</h3>
 <hr>
 <p>Thus,a Graph was constructed and implementation of Breadth First Search for the same graph was done successfully.</p>
